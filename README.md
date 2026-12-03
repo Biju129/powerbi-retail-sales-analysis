@@ -63,7 +63,7 @@ The initial analysis revealed the following observations:
 
 <!-- Add your Power BI dashboard screenshot here -->
 
-![Retail Sales Dashboard](screenshots/dashboard_overview.png)
+![Retail Sales Dashboard](screenshot/Dashboard-sales-analysis.png)
 
 ## 📁 Project Structure
 
@@ -77,7 +77,7 @@ powerbi-retail-sales-analysis/
 │   └── Superstore_analysis.pbix
 │
 ├── screenshots/
-│   └── dashboard.png
+│   └── Dashboard-sales-analysis.png
 │
 ├── insights/
 │   └── business_findings.md
